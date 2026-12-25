@@ -1,0 +1,9 @@
+PASS 1 失落的边境 stars 3 gold 783 crystal 692 ember 27 time 12.25
+PASS 2 余烬矿场 stars 3 gold 1343 crystal 914 ember 51 time 19.10
+PASS 3 破碎之墙 stars 3 gold 2043 crystal 1216 ember 89 time 21.35
+PASS 4 长夜守卫 stars 3 gold 2500 crystal 1538 ember 134 time 65.50
+PASS 5 遗迹回声 stars 3 gold 2500 crystal 1550 ember 199 time 27.65
+PASS 6 潮汐双桥 stars 3 gold 2500 crystal 1550 ember 254 time 26.05
+PASS 7 灰烬誓约 stars 3 gold 2500 crystal 1550 ember 270 time 39.65
+PASS 8 加冕之日 stars 2 gold 2500 crystal 1550 ember 270 time 60.85
+MAIN STORY COMPLETED

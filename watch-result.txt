@@ -1,0 +1,7 @@
+PASS Duplicate step cannot collect twice
+PASS Free first mission, two giants, rest of roster and frozen clock during instructions
+PASS First victory, permanent home, chosen name and campaign progress
+PASS Exit mid-lesson or finish replay without replacing story progress
+Blender model height bounds {"guard":["0.01","1.67"],"giant":["-0.02","2.46"],"ranger":["0.01","1.62"],"breaker":["0.01","1.55"],"hero":["0.01","1.97"]}
+PASS Five units, finite geometry and correct upright axis
+FIRST WATCH PASSED

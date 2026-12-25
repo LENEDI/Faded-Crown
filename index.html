@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#18282b"><title>The Faded Crown · 旧冕</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="topbar">
+  <a id="brand" class="brand" href="#"><span class="crest">♛</span><span><strong>THE FADED CROWN</strong><small>旧 冕</small></span></a>
+  <nav id="mainNav"><button data-mode="home" class="active">主城</button><button data-mode="campaign">战役</button><button data-mode="sandbox">自由沙盒</button><button data-mode="creator">创作工作室</button><button data-mode="codex">王国百科</button></nav>
+  <div class="resources" id="resources"></div><button data-act="manual" class="square" title="怎么玩 · 新手教学">?</button><button id="menuButton" class="square" title="主菜单">☰</button><button id="settings" class="square" title="设置">⚙</button>
+</header>
+<main id="layout">
+  <aside id="left" class="side left"></aside>
+  <section id="viewport">
+    <canvas id="gl" aria-label="三维游戏场景"></canvas><canvas id="overlay"></canvas>
+    <div class="scenehead"><div id="sceneTitle"></div><div id="sceneSub"></div></div>
+    <div class="camerabar"><button id="camMode" title="策略 / 自由视角">透视</button><button id="camReset" title="镜头复位">⌖</button><button id="camLeft" title="左旋">↶</button><button id="camRight" title="右旋">↷</button></div>
+    <div id="modeHint" class="modehint"></div>
+    <div id="dock" class="dock"></div>
+    <div id="watch" hidden></div><div id="guidance"></div><div id="quick"></div>
+    <div id="fallback" hidden>当前浏览器无法启动 WebGL。请使用启用了硬件加速的 Chrome 或 Edge。</div>
+  </section>
+  <aside id="right" class="side right"></aside>
+</main>
+<footer><span id="status">● 本地存档已就绪</span><span>WASD 移动　滚轮缩放　中键/右键拖拽旋转　ESC 取消</span><span>VER 0.4 · THE FIRST WATCH · 旧冕</span></footer>
+<div id="titleScreen" hidden><div class="titleVeil"></div><div class="titlePanel"><div class="titleCrest"></div><h1><span>THE FADED</span>CROWN</h1><div class="titleChinese">旧　冕</div><p class="titleLine">王冠已逝，王国未亡。</p><div class="titleActions" id="titleActions"></div><div class="titleFoot">本地存档　·　THE FIRST WATCH <span>V0.4</span></div></div><button class="tourBtn" data-act="tour"><span>◉　实景巡游</span><b>←　返回主菜单</b></button></div>
+<div id="notification" role="status"></div><div id="modal" class="modal" hidden></div>
+<script src="src/data.js"></script><script src="src/content.js"></script><script src="src/engine.js"></script><script src="src/art.js"></script><script src="assets/forge/cast.js"></script><script src="src/forge.js"></script><script src="assets/forge/atlas.js"></script><script src="src/premium-art.js"></script><script src="src/projects.js"></script><script src="src/game.js"></script>
+</body></html>

@@ -1,0 +1,45 @@
+PASS Title menu and named new kingdom
+PASS 3D encyclopaedia with gameplay stats, lore, tactics, and editor link
+PASS Home mesh contains actual 3D geometry
+PASS 3D camera projection and mouse ground picking round-trip
+PASS Build, collision validation, resource debit, upgrade
+PASS Battle reconnaissance is free and shows defence information
+PASS Army preset save/load
+PASS Layout position restore without duplicating buildings
+PASS Sandbox buildings, army and economy isolated
+PASS Troop appearance applies without changing canonical combat stats
+PASS Building appearance persisted and rendered
+PASS Actual welded vertex editing, persistence and local version history
+PASS Map edit, undo/redo, validation, save
+PASS Custom map playable
+OUTCOME 0 true 137.74999999999721 crystal
+MISSION 0 siege destroyed=8 survivors=17 time=137.7 objectiveRemaining=1 rescue=null
+OUTCOME 1 true 130.89999999999566 mortar
+MISSION 1 raid destroyed=11 survivors=15 time=130.9 objectiveRemaining=1 rescue=null
+OUTCOME 2 true 143.64999999999515 storm,mine,wall,wall,wall,wall,wall,wall,wall,wall,wall,wall,wall,wall
+MISSION 2 siege destroyed=24 survivors=15 time=143.6 objectiveRemaining=14 rescue=null
+OUTCOME 3 true 39.50000000000372 hall,tower,tower,mortar,wall,wall,wall,wall,wall,wall,wall,wall
+MISSION 3 defend destroyed=0 survivors=11 time=39.5 objectiveRemaining=0 rescue=null
+OUTCOME 4 true 142.3499999999937 
+MISSION 4 rescue destroyed=15 survivors=14 time=142.3 objectiveRemaining=0 rescue={"x":10.5,"z":17.95500000000006,"active":true,"hp":250}
+OUTCOME 5 true 97.80000000000082 
+MISSION 5 raid destroyed=17 survivors=11 time=97.8 objectiveRemaining=0 rescue=null
+OUTCOME 6 true 80.35000000000225 
+MISSION 6 siege destroyed=35 survivors=11 time=80.4 objectiveRemaining=0 rescue=null
+OUTCOME 7 true 99.14999999999438 
+MISSION 7 siege destroyed=34 survivors=8 time=99.1 objectiveRemaining=0 rescue=null
+PASS Main campaign rewards and progression
+PASS Per-unit combat damage telemetry
+PASS Heroes level up, equipment affects combat snapshot, pet deploys and heals
+PASS Sandbox hero and technology isolated
+PASS Achievements can only be claimed once
+PASS Elite unit and siege machine are playable
+PASS Effective graphics quality switch
+PASS Local serialization
+PASS Save file round trip, invalid lot and malformed JSON rejected
+PASS City defence drill ends, preserving layout and treasury
+PASS Projected surface pick, extrusion, side triangles, undo / redo and local building project
+PASS Imported troop projects cannot write gameplay values
+PASS Impassable cliff cuts rejected, map project import and duplicate
+PASS Fresh reload from secondary local copy after corrupting primary save
+ALL CORE SMOKE CHECKS PASSED

@@ -1,0 +1,264 @@
+{
+  "version": "0.4",
+  "format": "glTF 2.0 binary; original procedural meshes; color is vertex color; static pose meshes, not rigged",
+  "models": [
+    {
+      "name": "hall-L1",
+      "triangles": 16774,
+      "vertices": 17010,
+      "bytes": 814896
+    },
+    {
+      "name": "hall-L2",
+      "triangles": 24818,
+      "vertices": 23465,
+      "bytes": 1143804
+    },
+    {
+      "name": "hall-L3",
+      "triangles": 31314,
+      "vertices": 31134,
+      "bytes": 1497844
+    },
+    {
+      "name": "hall-L4",
+      "triangles": 39838,
+      "vertices": 38201,
+      "bytes": 1854544
+    },
+    {
+      "name": "mine-L1",
+      "triangles": 9950,
+      "vertices": 13630,
+      "bytes": 611256
+    },
+    {
+      "name": "mine-L2",
+      "triangles": 10176,
+      "vertices": 13885,
+      "bytes": 623148
+    },
+    {
+      "name": "mine-L3",
+      "triangles": 10312,
+      "vertices": 14127,
+      "bytes": 633492
+    },
+    {
+      "name": "mine-L4",
+      "triangles": 10312,
+      "vertices": 14127,
+      "bytes": 633492
+    },
+    {
+      "name": "crystal-L1",
+      "triangles": 6840,
+      "vertices": 8688,
+      "bytes": 396024
+    },
+    {
+      "name": "crystal-L2",
+      "triangles": 7176,
+      "vertices": 8872,
+      "bytes": 406668
+    },
+    {
+      "name": "crystal-L3",
+      "triangles": 7264,
+      "vertices": 8984,
+      "bytes": 411756
+    },
+    {
+      "name": "crystal-L4",
+      "triangles": 7264,
+      "vertices": 8984,
+      "bytes": 411768
+    },
+    {
+      "name": "ember-L1",
+      "triangles": 452,
+      "vertices": 612,
+      "bytes": 28628
+    },
+    {
+      "name": "vault-L1",
+      "triangles": 382,
+      "vertices": 632,
+      "bytes": 28508
+    },
+    {
+      "name": "camp-L1",
+      "triangles": 7514,
+      "vertices": 11490,
+      "bytes": 505008
+    },
+    {
+      "name": "camp-L2",
+      "triangles": 7734,
+      "vertices": 11858,
+      "bytes": 520884
+    },
+    {
+      "name": "camp-L3",
+      "triangles": 8190,
+      "vertices": 12490,
+      "bytes": 549088
+    },
+    {
+      "name": "camp-L4",
+      "triangles": 8446,
+      "vertices": 12942,
+      "bytes": 568432
+    },
+    {
+      "name": "lab-L1",
+      "triangles": 488,
+      "vertices": 666,
+      "bytes": 31000
+    },
+    {
+      "name": "tower-L1",
+      "triangles": 4894,
+      "vertices": 6494,
+      "bytes": 293680
+    },
+    {
+      "name": "tower-L2",
+      "triangles": 4930,
+      "vertices": 6578,
+      "bytes": 297136
+    },
+    {
+      "name": "tower-L3",
+      "triangles": 4954,
+      "vertices": 6626,
+      "bytes": 299152
+    },
+    {
+      "name": "tower-L4",
+      "triangles": 4954,
+      "vertices": 6626,
+      "bytes": 299152
+    },
+    {
+      "name": "mortar-L1",
+      "triangles": 408,
+      "vertices": 662,
+      "bytes": 29916
+    },
+    {
+      "name": "storm-L1",
+      "triangles": 314,
+      "vertices": 522,
+      "bytes": 23728
+    },
+    {
+      "name": "wall-L1",
+      "triangles": 2712,
+      "vertices": 3868,
+      "bytes": 172992
+    },
+    {
+      "name": "wall-L2",
+      "triangles": 2968,
+      "vertices": 4324,
+      "bytes": 192480
+    },
+    {
+      "name": "wall-L3",
+      "triangles": 3946,
+      "vertices": 5440,
+      "bytes": 244392
+    },
+    {
+      "name": "wall-L4",
+      "triangles": 3946,
+      "vertices": 5440,
+      "bytes": 244380
+    },
+    {
+      "name": "shrine-L1",
+      "triangles": 488,
+      "vertices": 666,
+      "bytes": 31008
+    },
+    {
+      "name": "decor-L1",
+      "triangles": 200,
+      "vertices": 328,
+      "bytes": 15364
+    },
+    {
+      "name": "guard",
+      "triangles": 14920,
+      "vertices": 14446,
+      "bytes": 700328
+    },
+    {
+      "name": "ranger",
+      "triangles": 13340,
+      "vertices": 12497,
+      "bytes": 611208
+    },
+    {
+      "name": "giant",
+      "triangles": 15094,
+      "vertices": 11537,
+      "bytes": 597708
+    },
+    {
+      "name": "breaker",
+      "triangles": 15920,
+      "vertices": 13187,
+      "bytes": 667008
+    },
+    {
+      "name": "mage",
+      "triangles": 3932,
+      "vertices": 7318,
+      "bytes": 311840
+    },
+    {
+      "name": "wing",
+      "triangles": 4482,
+      "vertices": 7488,
+      "bytes": 324568
+    },
+    {
+      "name": "healer",
+      "triangles": 3932,
+      "vertices": 7318,
+      "bytes": 311844
+    },
+    {
+      "name": "scout",
+      "triangles": 4785,
+      "vertices": 8096,
+      "bytes": 350100
+    },
+    {
+      "name": "sentinel",
+      "triangles": 15390,
+      "vertices": 15393,
+      "bytes": 740068
+    },
+    {
+      "name": "ram",
+      "triangles": 2250,
+      "vertices": 2848,
+      "bytes": 130732
+    },
+    {
+      "name": "hero",
+      "triangles": 15390,
+      "vertices": 15393,
+      "bytes": 740060
+    },
+    {
+      "name": "pet",
+      "triangles": 294,
+      "vertices": 356,
+      "bytes": 17508
+    }
+  ]
+}
